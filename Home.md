@@ -53,7 +53,7 @@ W Device ID | Internal, used to avoid duplicate saves.
 
 <h2>Device types</h2>
 <ul>
-<li><strong>Devices:</strong> iPad, iPhone, Apple Pencil, Apple Watch, Laptop, Phone (Android), Tablet (other), Keyboard / accessory, GPS, GPS Camera, Asset tag, Other.</li>
+<li><strong>Devices:</strong> iPad, iPhone, Apple Pencil, Apple Watch, Laptop, Phone (Android), Tablet (other), Keyboard / accessory, GPS Tracker, GPS Dash Cam, Asset tag, Other.</li>
 <li><strong>Tools:</strong> Power tool, Hand tool, Other.</li>
 </ul>
 <p>To change the lists, edit <code>TYPES_BY_LIST</code> in <code>index.html</code>.</p>
@@ -61,6 +61,7 @@ W Device ID | Internal, used to avoid duplicate saves.
 <ol>
 <li><strong>Code.gs:</strong> in Apps Script, paste the new file, then <strong>Deploy &gt; Manage deployments &gt; New version</strong>.</li>
 <li><strong>index.html:</strong> commit the new file to the GitHub Pages repository.</li>
+<li>After the GPS rename, run <code>renameGpsTypes()</code> once from the Apps Script editor. It renames old "GPS" rows to "GPS Tracker" and "GPS Camera" rows to "GPS Dash Cam".</li>
 <li>If the page or script asks for permission, run <code>authorize()</code> once from the Apps Script editor.</li>
 <li>Make one save from the scanner. If the sheet layout changed, the Devices tab is reordered automatically and a backup copy named <code>Devices (before reorder ...)</code> is kept.</li>
 </ol>
